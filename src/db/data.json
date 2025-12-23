@@ -1,0 +1,448 @@
+{
+  "kb": {
+    "restaurant_info": {
+      "name": "Spice & Grill",
+      "type": "Web-based Restaurant Chatbot",
+      "description": "Smart Bites is a full-service restaurant offering dine-in, takeaway, and home delivery through a web chatbot.",
+      "location": {
+        "address": "Main Boulevard, City Center",
+        "city": "Karachi",
+        "country": "Pakistan"
+      },
+      "contact": {
+        "phone": "+92-300-1234567",
+        "email": "support@smartbites.com"
+      }
+    },
+    "working_hours": {
+      "weekdays": "12:00 PM - 11:00 PM",
+      "weekends": "1:00 PM - 12:00 AM",
+      "note": "Hours may vary on public holidays"
+    },
+    "menu": {
+      "currency": "PKR",
+      "categories": [
+        {
+          "name": "Starters",
+          "items": [
+            {
+              "id": "ST1",
+              "name": "French Fries",
+              "price": 350,
+              "description": "Crispy salted fries",
+              "image": "/images/fries.png"
+            },
+            {
+              "id": "ST2",
+              "name": "Cheese Garlic Bread",
+              "price": 450,
+              "description": "Toasted bread with garlic butter and cheese",
+              "image": "/images/pizza.png"
+            },
+            {
+              "id": "ST3",
+              "name": "Chicken Wings",
+              "price": 650,
+              "description": "Spicy chicken wings",
+              "image": "/images/wings.png"
+            },
+            {
+              "id": "ST4",
+              "name": "Chicken Nuggets",
+              "price": 500,
+              "description": "Breaded chicken bites",
+              "image": "/images/wings.png"
+            }
+          ]
+        },
+        {
+          "name": "Soups",
+          "items": [
+            {
+              "id": "SP1",
+              "name": "Chicken Corn Soup",
+              "price": 300,
+              "description": "Classic chicken corn soup",
+              "image": "https://images.unsplash.com/photo-1547592166-23ac45744acd?auto=format&fit=crop&w=800&q=80"
+            },
+            {
+              "id": "SP2",
+              "name": "Hot & Sour Soup",
+              "price": 320,
+              "description": "Spicy and tangy soup",
+              "image": "https://images.unsplash.com/photo-1547592166-23ac45744acd?auto=format&fit=crop&w=800&q=80"
+            }
+          ]
+        },
+        {
+          "name": "Fast Food",
+          "items": [
+            {
+              "id": "FF1",
+              "name": "Zinger Burger",
+              "price": 650,
+              "description": "Crispy chicken burger",
+              "image": "/images/burger.png"
+            },
+            {
+              "id": "FF2",
+              "name": "Beef Burger",
+              "price": 700,
+              "description": "Juicy beef patty burger",
+              "image": "/images/burger.png"
+            },
+            {
+              "id": "FF3",
+              "name": "Chicken Shawarma",
+              "price": 450,
+              "description": "Grilled chicken wrap",
+              "image": "https://images.unsplash.com/photo-1561651823-34feb02250e4?auto=format&fit=crop&w=800&q=80"
+            },
+            {
+              "id": "FF4",
+              "name": "Club Sandwich",
+              "price": 550,
+              "description": "Layered sandwich with chicken and egg",
+              "image": "https://images.unsplash.com/photo-1528735602780-2552fd46c7af?auto=format&fit=crop&w=800&q=80"
+            }
+          ]
+        },
+        {
+          "name": "Pakistani Cuisine",
+          "items": [
+            {
+              "id": "PK1",
+              "name": "Chicken Biryani",
+              "price": 450,
+              "description": "Aromatic rice with spicy chicken",
+              "image": "/images/biryani.png"
+            },
+            {
+              "id": "PK2",
+              "name": "Chicken Karahi (Half)",
+              "price": 850,
+              "description": "Traditional chicken curry",
+              "image": "https://images.unsplash.com/photo-1585937421612-70a008356fbe?auto=format&fit=crop&w=800&q=80"
+            },
+            {
+              "id": "PK3",
+              "name": "Chicken Karahi (Full)",
+              "price": 1600,
+              "description": "Traditional chicken curry generic",
+              "image": "https://images.unsplash.com/photo-1585937421612-70a008356fbe?auto=format&fit=crop&w=800&q=80"
+            },
+            {
+              "id": "PK4",
+              "name": "Daal Fry",
+              "price": 350,
+              "description": "Spicy lentil curry",
+              "image": "https://images.unsplash.com/photo-1585937421612-70a008356fbe?auto=format&fit=crop&w=800&q=80"
+            }
+          ]
+        },
+        {
+          "name": "BBQ",
+          "items": [
+            {
+              "id": "BB1",
+              "name": "Chicken Tikka",
+              "price": 600,
+              "description": "Grilled chicken leg/chest piece",
+              "image": "/images/biryani.png"
+            },
+            {
+              "id": "BB2",
+              "name": "Chicken Malai Boti",
+              "price": 750,
+              "description": "Creamy grilled chicken boneless",
+              "image": "https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?auto=format&fit=crop&w=800&q=80"
+            },
+            {
+              "id": "BB3",
+              "name": "Seekh Kebab",
+              "price": 550,
+              "description": "Minced meat skewers",
+              "image": "https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?auto=format&fit=crop&w=800&q=80"
+            }
+          ]
+        },
+        {
+          "name": "Rice & Noodles",
+          "items": [
+            {
+              "id": "RN1",
+              "name": "Chicken Fried Rice",
+              "price": 500,
+              "description": "Stir fried rice with chicken",
+              "image": "https://images.unsplash.com/photo-1603133872878-684f208fb84b?auto=format&fit=crop&w=800&q=80"
+            },
+            {
+              "id": "RN2",
+              "name": "Chinese Chow Mein",
+              "price": 550,
+              "description": "Stir fried noodles",
+              "image": "https://images.unsplash.com/photo-1585032226651-759b368d7246?auto=format&fit=crop&w=800&q=80"
+            }
+          ]
+        },
+        {
+          "name": "Desserts",
+          "items": [
+            {
+              "id": "DS1",
+              "name": "Chocolate Lava Cake",
+              "price": 450,
+              "description": "Warm chocolate cake with molten center",
+              "image": "/images/cake.png"
+            },
+            {
+              "id": "DS2",
+              "name": "Ice Cream (2 Scoops)",
+              "price": 300,
+              "description": "Vanilla, Chocolate, or Strawberry",
+              "image": "/images/cake.png"
+            },
+            {
+              "id": "DS3",
+              "name": "Gulab Jamun",
+              "price": 250,
+              "description": "Traditional sweet dumplings",
+              "image": "https://images.unsplash.com/photo-1589119908995-638550244017?auto=format&fit=crop&w=800&q=80"
+            }
+          ]
+        },
+        {
+          "name": "Beverages",
+          "items": [
+            {
+              "id": "BV1",
+              "name": "Soft Drink",
+              "price": 150,
+              "description": "Cola, Sprite, or Fanta",
+              "image": "https://images.unsplash.com/photo-1544145945-f904253d0c7b?auto=format&fit=crop&w=800&q=80"
+            },
+            {
+              "id": "BV2",
+              "name": "Mineral Water",
+              "price": 100,
+              "description": "Bottled water",
+              "image": "https://images.unsplash.com/photo-1544145945-f904253d0c7b?auto=format&fit=crop&w=800&q=80"
+            },
+            {
+              "id": "BV3",
+              "name": "Fresh Lime",
+              "price": 200,
+              "description": "Refreshing lime soda",
+              "image": "https://images.unsplash.com/photo-1544145945-f904253d0c7b?auto=format&fit=crop&w=800&q=80"
+            },
+            {
+              "id": "BV4",
+              "name": "Tea",
+              "price": 150,
+              "description": "Milk tea",
+              "image": "https://images.unsplash.com/photo-1544145945-f904253d0c7b?auto=format&fit=crop&w=800&q=80"
+            }
+          ]
+        }
+      ]
+    },
+    "faq": [
+      {
+        "question": "Can I order online from the website?",
+        "answer": "Yes, you can place your order directly using our web chatbot."
+      },
+      {
+        "question": "Do you provide home delivery?",
+        "answer": "Yes, we deliver within a 10 km radius."
+      },
+      {
+        "question": "What payment methods are accepted?",
+        "answer": "Cash on delivery and card payments are accepted."
+      }
+    ]
+  },
+  "orders": [
+    {
+      "id": "d665d22c-8288-4e7e-a5bd-1ebcf4998a65",
+      "items": [
+        {
+          "name": "Chicken Biryani",
+          "quantity": 1
+        }
+      ],
+      "totalAmount": 450,
+      "status": "confirmed",
+      "customerDetail": "Guest (Mock)",
+      "createdAt": "2025-12-23T05:44:21.549Z"
+    },
+    {
+      "id": "47f37b90-970c-4e90-990c-185e6a88cd7e",
+      "items": [
+        {
+          "name": "Chicken Tikka",
+          "quantity": 1
+        }
+      ],
+      "totalAmount": 600,
+      "status": "confirmed",
+      "customerDetail": "Guest (Mock)",
+      "createdAt": "2025-12-23T05:48:20.525Z"
+    },
+    {
+      "id": "36284e95-f585-4d85-a7be-ba06dbc51178",
+      "items": [
+        {
+          "name": "Chicken Tikka",
+          "quantity": 1
+        }
+      ],
+      "totalAmount": 600,
+      "status": "confirmed",
+      "customerDetail": "Guest (Mock)",
+      "createdAt": "2025-12-23T05:48:43.486Z"
+    },
+    {
+      "id": "029eda0c-e8e6-44f7-a236-b8b663050cef",
+      "items": [
+        {
+          "name": "Club Sandwich",
+          "quantity": 1
+        }
+      ],
+      "totalAmount": 550,
+      "status": "confirmed",
+      "customerDetail": "Guest (Mock)",
+      "createdAt": "2025-12-23T06:21:46.023Z"
+    },
+    {
+      "id": "02ee33c3-c2de-4761-a25c-dc0c8070b383",
+      "items": [
+        {
+          "name": "Chicken Tikka",
+          "quantity": 2,
+          "cartId": "42959333-04c3-4202-9091-b8735bc80ded"
+        },
+        {
+          "name": "Gulab Jamun",
+          "quantity": 3,
+          "cartId": "d250f6f0-3115-42ed-9d58-9075737ec64a"
+        }
+      ],
+      "totalAmount": null,
+      "status": "completed",
+      "customerDetail": "Team20",
+      "createdAt": "2025-12-23T12:13:14.929Z"
+    },
+    {
+      "id": "bfe88364-4d71-4ec1-bb11-435c644f1324",
+      "items": [
+        {
+          "name": "Chicken Shawarma",
+          "quantity": 3,
+          "cartId": "50c867ea-3979-44cd-a9b3-791ed3b5186c"
+        }
+      ],
+      "totalAmount": null,
+      "status": "completed",
+      "customerDetail": "Admin User",
+      "createdAt": "2025-12-23T12:33:31.703Z"
+    },
+    {
+      "id": "14e62944-40c3-4d4a-b3d1-febdf2e5b1e0",
+      "items": [
+        {
+          "name": "Chicken Corn Soup",
+          "quantity": 3,
+          "cartId": "8be8dcde-3ef2-440c-a962-fe163a950d07"
+        }
+      ],
+      "totalAmount": null,
+      "status": "completed",
+      "customerDetail": "Admin User",
+      "createdAt": "2025-12-23T12:34:56.421Z"
+    },
+    {
+      "id": "e7b7caa0-f632-4c8d-858d-6fb2dfa06eff",
+      "items": [
+        {
+          "name": "Seekh Kebab",
+          "quantity": 4
+        }
+      ],
+      "totalAmount": null,
+      "status": "completed",
+      "customerDetail": "Admin User",
+      "createdAt": "2025-12-23T12:43:36.957Z"
+    },
+    {
+      "id": "e6cf83ed-2769-4857-b773-f8d10e200ef2",
+      "items": [
+        {
+          "name": "Mineral Water",
+          "quantity": 3
+        }
+      ],
+      "totalAmount": null,
+      "status": "cancelled",
+      "customerDetail": "Admin User",
+      "createdAt": "2025-12-23T13:21:13.866Z"
+    },
+    {
+      "id": "c4fde275-1703-4064-9f62-228c7b840ce2",
+      "items": [
+        {
+          "name": "Chicken Karahi (Full)",
+          "quantity": 1,
+          "price": 1600
+        }
+      ],
+      "totalAmount": 1600,
+      "status": "cancelled",
+      "customerDetail": "Bilal",
+      "createdAt": "2025-12-23T13:32:42.525Z"
+    },
+    {
+      "id": "87e18e61-feb7-45b4-9151-8003705eb4cc",
+      "items": [
+        {
+          "name": "Daal Fry",
+          "quantity": 1,
+          "price": 350
+        },
+        {
+          "name": "Fresh Lime",
+          "quantity": 1,
+          "price": 200
+        }
+      ],
+      "totalAmount": 550,
+      "status": "completed",
+      "customerDetail": "Bilal",
+      "createdAt": "2025-12-23T13:40:44.206Z"
+    },
+    {
+      "id": "7749c883-8cc1-4f26-af14-a212bb4a63bc",
+      "items": [
+        {
+          "name": "Chicken Biryani",
+          "quantity": 3,
+          "price": 450
+        },
+        {
+          "name": "Zinger Burger",
+          "quantity": 2,
+          "price": 650
+        },
+        {
+          "name": "Chicken Fried Rice",
+          "quantity": 2,
+          "price": 500
+        }
+      ],
+      "totalAmount": 3650,
+      "status": "completed",
+      "customerDetail": "Bilal",
+      "createdAt": "2025-12-23T17:34:51.518Z"
+    }
+  ]
+}
